@@ -1,0 +1,993 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+
+.navbar {
+      background-color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      
+    }
+
+    .navbar-brand {
+      padding: 0px;
+      margin: 0px;
+    }
+
+    .nav-link {
+      color: #333;
+      font-weight: 500;
+      margin: 0 10px;
+      transition: all 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #0d6efd;
+    }
+
+    .btn-contact {
+      background-color: #0d6efd;
+      color: #0d6efd;
+      border-radius: 50px;
+      padding: 8px 20px;
+      transition: 0.3s;
+    }
+
+    .btn-contact:hover {
+      background-color: #0066ff;
+    }
+
+    
+    .dropdown:hover .dropdown-menu {
+      display: block;
+    } 
+
+
+      .bannersection {
+      width: 100%;
+      background-repeat: no-repeat;
+      height: auto;  
+      position: relative;
+      background-image: url('Images/home-banner.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+      object-fit: cover;
+      height: 90vh;
+    }
+
+
+    .bannersection::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      z-index: 0;
+    }
+
+
+    .content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      padding: 20px;
+    }
+
+    .bannersection h1 {
+      font-family: "Zalando Sans Expanded", sans-serif;
+      font-size: 40px;
+      font-weight: 600;
+      margin-bottom: 30px;
+    }
+
+    .bannersection p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .bannersection .btn-primary {
+      background-color: #3281f9;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 30px;
+      transition: 0.3s ease;
+    }
+
+    .bannersection .btn-primary:hover {
+      background-color: #014dbe;
+    }
+
+    /* Responsive Typography */
+    @media (max-width: 768px) {
+      .bannersection h1 {
+        font-size: 30px;
+      }
+      .bannersection p {
+        font-size: 15px;
+      }
+    }
+
+
+    .about-section {
+    background-color: #fefef7;
+  }
+
+  .about-title {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #0d6efd;
+    position: relative;
+  }
+
+  .about-title::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 220px;
+    height: 3px;
+    background-color: #0d6efd;
+  }
+
+  .about-text {
+    padding-top: 30px;
+    color: #555;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 768px) {
+    .about-title {
+      text-align: center;
+    }
+    .about-title::after {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .about-text {
+      text-align: center;
+    }
+    .about-section .btn {
+      display: block;
+      margin: 0 auto;
+    }
+  }
+
+
+
+  .section-content {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #0d6efd;
+    position: relative;
+  }
+
+  .section-content::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 3px;
+    background-color: #0d6efd;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+ 
+  .service-box {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    height: 280px;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+  }
+
+  .service-box:hover {
+    transform: scale(1.03);
+  }
+
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(170, 170, 171, 0.6);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+  }
+
+  .service-box:hover .overlay {
+    opacity: 1;
+  }
+
+  .overlay h4 {
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+ 
+  @media (max-width: 768px) {
+    .service-content {
+      height: 220px;
+    }
+
+    .overlay h4 {
+      font-size: 20px;
+    }
+  }
+
+
+ /* .how-we-work {
+    background-color: #f5f6fb;
+  }
+
+  .section-title {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #0d6efd;
+    position: relative;
+  }
+
+  .section-title::after {
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 3px;
+    background-color: #0d6efd;
+    bottom: -10px;
+    left: 0;
+  }
+
+  .work-text {
+    color: #555;
+    line-height: 1.7;
+  }
+
+  .btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 25px;
+    transition: 0.3s ease;
+  }
+
+  .btn-primary:hover {
+    background-color: #0b5ed7;
+  }
+
+  @media (max-width: 768px) {
+    .section-title {
+      text-align: center;
+    }
+
+    .section-title::after {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .work-text {
+      text-align: center;
+    }
+
+    .btn {
+      display: block;
+      margin: 0 auto;
+    }
+  } */
+
+   .how-we-work {
+      position: relative;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .contentt {
+      font-family: "Zalando Sans Expanded", sans-serif;
+      color: #0d6efd;
+      font-weight: 700;
+      font-size: 40px;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+      position: relative;
+      background-color: linear-gradient(right, rgb(2, 2, 121),blue);
+     
+    }
+
+    .contentt::after {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 3px;
+    background-color: #0d6efd;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+    .work-carousel .item {
+      position: relative;
+      height: 550px;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .work-carousel .item::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 1;
+    }
+
+    .work-content {
+      position: relative;
+      z-index: 2;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 40px;
+      border-radius: 12px;
+      max-width: 700px;
+      margin: auto;
+      color: #fff;
+      animation: fadeInUp 0.8s ease;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .step-number {
+      font-size: 40px;
+      font-weight: 700;
+      color: #0d6efd;
+    }
+
+    .work-content h3 {
+      color: #fff;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .work-content p {
+      color: #eaeaea;
+      font-size: 20px;
+    }
+
+    .work-carousel .owl-nav button {
+      background: #fff ;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      transition: 0.3s;
+    }
+
+    .work-carousel .owl-nav button:hover {
+      background: #0d6efd ;
+    }
+
+    .work-carousel .owl-nav button span {
+      font-size: 24px;
+      color: #ffffff;
+    }
+
+    .work-carousel .owl-nav button:hover span {
+      color: #fff;
+    }
+
+    .work-carousel .owl-nav {
+      position: absolute;
+      top: 45%;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 40px;
+      z-index: 5;
+    }
+
+
+
+  .why-choose-us {
+    background-color: #ffffff;
+  }
+
+  .whyus-title {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #0d6efd;
+    position: relative;
+  }
+
+  .whyus-title::after {
+    content: "";
+    position: absolute;
+    width: 360px;
+    height: 3px;
+    background-color: #0d6efd;
+    bottom: -10px;
+    left: 0;
+  }
+
+  .choose-text {
+    color: #555;
+    line-height: 1.7;
+  }
+
+  .btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 25px;
+    transition: 0.3s ease;
+  }
+
+  .btn-primary:hover {
+    background-color: #054ebc;
+  }
+
+  @media (max-width: 768px) {
+    .whyus-title {
+      text-align: center;
+    }
+
+    .whyus-title::after {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .choose-text, .list-unstyled {
+      text-align: center;
+    }
+
+    .btn {
+      display: block;
+      margin: 0 auto;
+    }
+  }
+
+
+  
+  .stats-section {
+    background-color: #fcfdff;
+  }
+
+  .stats-heading {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #0d6efd;
+    
+    margin-bottom: 25px;
+  }
+
+  .stats-text {
+    color: #474646;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .stat-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 30px 20px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .stat-card:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .stat-number {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #313131;
+    margin-bottom: 10px;
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #9e9f9f;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  @media (max-width: 992px) {
+    .stats-heading {
+      font-size: 36px;
+    }
+
+    .stat-number {
+      font-size: 40px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .stats-section {
+      text-align: center;
+    }
+
+    .stats-heading {
+      font-size: 32px;
+      text-align: center;
+    }
+
+    .stats-text {
+      text-align: center;
+      font-size: 15px;
+    }
+
+    .stat-card {
+      margin-bottom: 15px;
+    }
+
+    .stat-number {
+      font-size: 36px;
+    }
+
+    .stat-label {
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .stats-heading {
+      font-size: 28px;
+    }
+
+    .stat-number {
+      font-size: 32px;
+    }
+  }
+
+
+  /*.partners-section {
+  background-color: #ffffff;
+  padding: 60px 0;
+}
+
+.partner-card {
+  background-color: #ffffff;
+  border-radius: 0;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+}
+
+.partner-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.partner-image {
+  background-color: #e9f6f9;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  position: relative;
+}
+
+.partner-image img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  max-width: 200px;
+  border-radius: 0;
+}
+
+.partner-info {
+  background-color: #f8f8f8;
+  padding: 25px 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.partner-name {
+  font-size: 22px;
+  font-weight: 600;
+  color: #303ba0;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.partner-title {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.partner-location {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.partner-divider {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 12px 0;
+  opacity: 0.3;
+}
+
+.partner-contacts {
+  font-size: 14px;
+  color: #333;
+  margin-top: auto;
+}
+
+
+
+.separator {
+  margin: 0 8px;
+  color: #333;
+}
+
+.partners-carousel .owl-nav {
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+
+.partners-carousel .owl-item {
+  padding: 0 10px;
+}
+
+.partners-carousel {
+  position: relative;
+}
+
+.partners-carousel .owl-nav {
+  margin-top: 0;
+}
+
+.partners-carousel .owl-nav button {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  background: #0d6efd;
+  color: #fff;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.partners-carousel .owl-nav .owl-prev { left: -40px; }
+.partners-carousel .owl-nav .owl-next { right: -40px; }
+
+.partners-carousel .owl-nav button:hover {
+  background: #0b5ed7;
+}
+
+@media (max-width: 1200px) {
+  .partner-image {
+    min-height: 220px;
+  }
+  
+  .partner-name {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .partner-card:hover {
+    transform: scale(1.02);
+  }
+  
+  .partner-image {
+    min-height: 200px;
+  }
+  
+  .partner-info {
+    padding: 20px 15px;
+  }
+  
+  .partner-name {
+    font-size: 18px;
+  }
+  
+  .partner-title,
+  .partner-location {
+    font-size: 14px;
+  }
+} */
+
+.partners-section {
+      padding: 80px 0;
+      text-align: center;
+      background-color: #353439;
+      background-image: url(Images/blur.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+
+    }
+
+    .partners-section h2 {
+      font-family: "Zalando Sans Expanded", sans-serif;
+      color: #0056ff;
+      font-weight: 700;
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .partners-section h2::after {
+      content: "";
+      width: 250px;
+      height: 3px;
+      background: #0056ff;
+      display: block;
+      margin: 10px auto 0;
+    }
+
+    .partner-card {
+      background: #f4fbff;
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .partner-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .partner-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .partner-info {
+      padding: 20px;
+    }
+
+    .partner-info h5 {
+      color: #0033cc;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .partner-info p {
+      color: #555;
+      margin-bottom: 5px;
+    }
+
+    .partner-info .city {
+      color: #000;
+      font-weight: 600;
+    }
+
+    .partners-carousel .owl-nav {
+  position: absolute;
+  top: 40%;
+  width: 110%;
+  left: -5%;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none; 
+    }
+
+.partners-carousel .owl-nav button {
+  background: #6e6d6d ;
+  color: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  width: 45px;
+  height: 75px;
+  pointer-events: all; 
+  transition: 0.3s;
+}
+
+.partners-carousel .owl-nav button:hover {
+  background: #0056ff ;
+}
+
+.partners-carousel .owl-nav button span {
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.partners-carousel .owl-nav button:hover span {
+  color: #fff;
+}
+
+    
+
+.team-section {
+   background-color: #fff; 
+  }
+.team-heading {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: #0d6efd;
+  position: relative;
+}
+.team-heading::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -10px;
+  width: 220px;
+  height: 3px;
+  background-color: #0d6efd;
+}
+
+.team-card {
+  position: relative;
+  background: #ffffff;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.team-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 24px rgba(0,0,0,.08);
+}
+
+.team-photo img {
+  display: block;
+  width: 100%;
+  height: 320px;          
+  object-fit: cover;
+}
+
+.team-meta {
+  background: #ffffff;
+  text-align: center;
+  justify-content: center;
+  margin: 10px    ;
+  padding: 14px 10px;
+}
+.team-name {
+   color: #2d2d2d;
+    font-weight: 600;
+   }
+.team-role { 
+  color: #6c757d;
+ }
+.team-mail { 
+  color: #0d6efd;
+   text-decoration: none; 
+}
+.team-mail:hover {
+   text-decoration: underline; 
+  }
+
+@media (max-width: 576px) {
+  .team-photo img { 
+    height: 260px; 
+  }
+  .team-meta {
+     width: 90%;
+     }
+}
+
+
+
+.footer-section {
+  background: #0d1117;
+  background-image: url(Images/foot.jpg);
+  background-repeat: no-repeat;
+  height: auto;
+  width: 100%;
+  color: #ccc;
+  overflow: hidden;
+  position: relative;
+  background-size: cover;
+
+}
+
+.footer-title {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #0d6efd;
+}
+
+.newsletter-form .form-control {
+  border-radius: 30px 0 0 30px;
+  border: none;
+}
+
+.newsletter-form .btn {
+  border-radius: 0 30px 30px 0;
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+}
+
+.social-icons a {
+  display: inline-block;
+  background: #1a1f25;
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  transition: 0.3s;
+  justify-content: end;
+}
+
+.social-icons a:hover {
+  background: #0d6efd;
+  color: #fff;
+} 
+
+
+
+  @media (max-width: 767px) {
+    .footer-section {
+      text-align: center;
+    }
+  }
